@@ -219,8 +219,6 @@ That's it. Cannot be easier than that :)
 
 Available on Nuget: https://www.nuget.org/packages/MarcTron.Admob
 
-Project website: https://www.xamarinexpert.it/site/Plugin/MTAdmob
-
 Tutorial: https://www.xamarinexpert.it/admob-made-easy/
 
 To report any issue: https://bitbucket.org/marcojak81/mtadmob
